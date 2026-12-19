@@ -58,11 +58,11 @@ stages:
           imageTags: '9.0-aspnetcore-runtime-server-core-ltsc'
         net100:
           imageDisplayName: '.NET 10'
-          runtimeVersion: '10.0.15'
+          runtimeVersion: '10.0.16'
           imageTags: '10.0-aspnetcore-runtime-server-core-ltsc,lts,latest-lts'
         net110:
           imageDisplayName: '.NET 11'
-          runtimeVersion: '11.0.0'
+          runtimeVersion: '11.0.1'
           imageTags: '11.0-aspnetcore-runtime-server-core-ltsc,sts,latest'
         netpreview:
           imageDisplayName: '.NET Preview'
